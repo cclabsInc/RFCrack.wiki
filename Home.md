@@ -1,5 +1,22 @@
-Welcome to the RFCrack wiki!
+# Welcome to the RFCrack wiki!
 
-Initial Release Walkthrough Tutorial: 
-
+## Initial Release Walkthrough Tutorial: 
 https://www.youtube.com/watch?v=H7-g15YZBiI
+
+
+## Version 1.1 Changes: 
+
+**Device Templates:**
+
+I added saving and loading device templates: 
+ -d will ask you for a template name at the end of your attack and allow you to save your working configuration
+
+ -l added to your cmdline with the filename will load in the previous settings
+
+There is an example file in the directory called doorbell.config which you can modify directly if you wish
+
+**I also added in the ability to change more settings:**
+
+-V deviation for your modulation 
+
+-S change the channel spacing 
