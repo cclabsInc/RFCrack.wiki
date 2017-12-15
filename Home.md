@@ -3,8 +3,8 @@
 ## Initial Release Walkthrough Tutorial: 
 https://www.youtube.com/watch?v=H7-g15YZBiI
 
-## Hardware Needed: YardStick: 
-https://goo.gl/wd88sr
+## Hardware Needed: 
+YardStick: https://goo.gl/wd88sr
 
 
 
