@@ -24,3 +24,8 @@ There is an example file in the directory called doorbell.config which you can m
 -V deviation for your modulation 
 
 -S change the channel spacing 
+
+## Version 1.1 Changes: 
+
+**Scanning Logs:**
+Scanning logs were added to brute forcing and known frequency scanning for red teaming initiatives and drop boxes
