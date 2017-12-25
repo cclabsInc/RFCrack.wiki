@@ -28,4 +28,8 @@ There is an example file in the directory called doorbell.config which you can m
 ## Version 1.2 Changes: 
 
 **Scanning Logs:**
+
 Scanning logs were added to brute forcing and known frequency scanning for red teaming initiatives and drop boxes
+This will happen automatically and create log files in the scanning_logs folder.  
+
+There were also numerous other small changes and code reworking since the last release. 
