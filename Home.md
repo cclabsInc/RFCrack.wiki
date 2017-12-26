@@ -33,4 +33,5 @@ Scanning logs were added to brute forcing and known frequency scanning for red t
 This will happen automatically and create log files in the scanning_logs folder.  
 
 The files folder is now captures folder, with all the new additions and folders added, it needed to be more clearly named. 
+
 There were also numerous other small changes and code reworking since the last release. 
