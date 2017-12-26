@@ -32,6 +32,6 @@ There is an example file in the directory called doorbell.config which you can m
 Scanning logs were added when scanning known frequencies or bruteforcing for red teaming initiatives and drop boxes that need a log for later use. 
 This will happen automatically and create log files in the scanning_logs folder.  
 
-The files folder is now captures folder, with all the new additions and folders added, it needed to be more clearly defined. 
+The files folder was renamed to captures, with all the new functionality and folders added to support that functionality, folders needed to be more clearly defined. 
 
 There were also numerous other small changes and code reworking since the last release. 
