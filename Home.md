@@ -35,3 +35,9 @@ This will happen automatically and create log files in the scanning_logs folder.
 The files folder was renamed to captures, with all the new functionality and folders added to support that functionality, folders needed to be more clearly defined. 
 
 There were also numerous other small changes and code reworking since the last release. 
+
+
+
+## Version 1.3 In the works: 
+
+Adding features that will mostly automate reversing of blackbox devices with clickers. 
