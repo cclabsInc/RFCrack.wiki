@@ -42,6 +42,8 @@ There were also numerous other small changes and code reworking since the last r
 
 **Signal Identification and Graphing** 
  - Live Signal comparison and graphing - Complete
+
+This compares the likelihood of signal match as well as graphs the comparison
  
 Use 2 Console Windows:(Image display only tested on OSX, may pull up on linux) 
 
