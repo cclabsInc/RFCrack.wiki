@@ -38,7 +38,7 @@ There were also numerous other small changes and code reworking since the last r
 
 
 
-## Version 1.3: 
+## Version 1.3 Changes: 
 
 **Signal Identification and Graphing** 
  - Live Signal comparison and graphing - Complete
