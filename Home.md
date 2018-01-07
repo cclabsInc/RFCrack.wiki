@@ -38,6 +38,20 @@ There were also numerous other small changes and code reworking since the last r
 
 
 
-## Version 1.3 In the works: 
+## Version 1.3: 
 
-Adding features that will mostly automate reversing of blackbox devices with clickers. 
+**Signal Identification and Graphing** 
+ - Live Signal comparison and graphing - Complete
+ 
+Use 2 Console Windows:(Tested in OSX for the graphs, not linux yet, it may work I make no promises) 
+
+    Setup sniffer:      python RFCrack.py -k -c -f <frequency>
+
+    Setup Analysis:     python RFCrack.py -c -u <payload> -n
+
+ - Log analysis of signals and comparisons - Code is there, just finishing it up
+
+One use for signal identification is automating reversing of blackbox clicker devices 
+
+There is also experimental code added for other analysis and attacks, to be fully implemented in future release
+
