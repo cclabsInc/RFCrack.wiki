@@ -43,7 +43,7 @@ There were also numerous other small changes and code reworking since the last r
 **Signal Identification and Graphing** 
  - Live Signal comparison and graphing - Complete
  
-Use 2 Console Windows:(Tested in OSX for the graphs, not linux yet, it may work I make no promises) 
+Use 2 Console Windows:(Image display only tested on OSX not Linux) 
 
     Setup sniffer:      python RFCrack.py -k -c -f <frequency>
 
