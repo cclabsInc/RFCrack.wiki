@@ -43,7 +43,7 @@ There were also numerous other small changes and code reworking since the last r
 **Signal Identification and Graphing** 
  - Live Signal comparison and graphing - Complete
 
-This compares the likelihood of signal match as well as graphs the comparison
+This compares the likelihood of signal match percentage with each part of the live capture as well as graphs the comparison between your capture and the current live capture.
  
 Use 2 Console Windows:(Image display only tested on OSX, may pull up on linux) 
 
