@@ -60,6 +60,9 @@ There is also experimental code added for other analysis and attacks, to be full
 ## Version 1.4 Changes: 
 
 Cleaned a few things up, added single signal graphing as well: 
+
+**Single Signal Graphing: **
+
 python RFCrack.py -n -g -u <payload> 
 
 Fixed graphing in linux using Kali for testing. RFCrack is an OSX application, though I try to fix things in linux when I add new features I know may break in linux. 
