@@ -59,9 +59,9 @@ There is also experimental code added for other analysis and attacks, to be full
 
 ## Version 1.4 Changes: 
 
-Cleaned a few things up, added single signal graphing as well: 
+Cleaned a few things up, added single signal graphing as well:
 
-**Single Signal Graphing: **
+**Single Signal Graphing:**
 
 python RFCrack.py -n -g -u <payload> 
 
