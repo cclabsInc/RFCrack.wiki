@@ -40,7 +40,7 @@ There were also numerous other small changes and code reworking since the last r
 
 ## Version 1.3 Changes: 
 
-**Signal Identification and Graphing** 
+**Signal Identification and Graphing for Comparison** 
  - Live Signal comparison and graphing - Complete
 
 This compares the likelihood of signal match percentage with each part of the live capture as well as graphs the comparison between your capture and the current live capture.
@@ -61,7 +61,7 @@ There is also experimental code added for other analysis and attacks, to be full
 
 Cleaned a few things up, added single signal graphing as well:
 
-**Single Signal Graphing:**
+**Graphing captured signal:**
 
 python RFCrack.py -n -g -u <payload> 
 
