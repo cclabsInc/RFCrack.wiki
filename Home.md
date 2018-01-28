@@ -63,6 +63,6 @@ Cleaned a few things up, added single signal graphing as well:
 
 **Graphing captured signal:**
 
-python RFCrack.py -n -g -u <payload> 
+python RFCrack.py -n -g -u payload
 
 Fixed graphing in linux using Kali for testing. RFCrack is an OSX application, though I try to fix things in linux when I add new features I know may break in linux. 
