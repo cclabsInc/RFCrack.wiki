@@ -3,6 +3,9 @@
 ## Initial Release Walkthrough Tutorial: 
 https://www.youtube.com/watch?v=H7-g15YZBiI
 
+## Reversing Signals With RFCrack Tutorial: 
+https://www.youtube.com/watch?v=XqKoVFyOst0
+
 ## Hardware Needed: 
 YardStick: https://goo.gl/wd88sr
 
