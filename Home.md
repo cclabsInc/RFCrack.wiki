@@ -8,7 +8,9 @@ https://www.youtube.com/watch?v=XqKoVFyOst0
 
 ## 3 part RF Hacking series: 
 Part 1: https://console-cowboys.blogspot.com/2017/10/hacking-everything-with-rf-and-software.html
+
 Part 2: https://console-cowboys.blogspot.com/2017/10/hacking-everything-with-rf-and-software_24.html
+
 Part 3: https://console-cowboys.blogspot.com/2018/01/hacking-everything-with-rf-and-software.html
 
 ## Hardware Needed: 
