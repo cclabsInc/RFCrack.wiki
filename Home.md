@@ -63,6 +63,8 @@ Cleaned a few things up, added single signal graphing as well:
 
 **Graphing captured signal:**
 
+New Tutorial on some updated features: 
+Reversing Signals With RFCrack: https://www.youtube.com/watch?v=XqKoVFyOst0
 `python RFCrack.py -n -g -u <payload>`
 
 Fixed graphing in linux using Kali for testing. RFCrack is an OSX application, though I try to fix things in linux when I add new features I know may break in linux. 
