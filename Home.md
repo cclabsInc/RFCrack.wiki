@@ -82,8 +82,9 @@ https://www.youtube.com/watch?v=XqKoVFyOst0
 
 Fixed graphing in linux using Kali for testing. RFCrack is an OSX application, though I try to fix things in linux when I add new features I know may break in linux. 
 
-## Version 1.5_Temp Changes: 
+## Version 1.5 Changes: 
 
-Updated all files for Python3 with Ftypes for print, input_raw to input and a few other items. 
-This is UNTESTED code as I am on travel and updating everything.. Hence the "TEMP"
-Will be making a bunch of other updates over the next month.. 
+    VERSION Update: this has been updated to Python3 and should work but there are all
+                    kinds of issues I am running into with Yardstick firmware versions, 
+                    sdcc versions, rfcat etc which may also effect you.. See the RFCat documentation 
+                    if you run into issues. 
